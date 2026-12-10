@@ -1,3 +1,10 @@
+## 🚀 Live Demo
+
+Explore our application here:
+
+[🌤️ Dhaka City Daily Temperature Forecasting](https://dhaka-city-daily-temperature-forecasting.streamlit.app/)
+
+
 # Dhaka City Daily Temperature Forecasting Using ANN, LSTM and GRU
 
 A deep learning project that forecasts the **next-day mean temperature of Dhaka, Bangladesh** from the previous 30 days of weather data. Three architectures (ANN, LSTM, GRU) are compared against a simple persistence baseline, and the best model is deployed as a live Streamlit web app that fetches real, up-to-date weather data.
